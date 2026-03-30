@@ -10,7 +10,7 @@ export default function App() {
           Go to Onboarding
         </Text>
       </Link>
-      <Link href="/tabs">
+      <Link href="/tabs/home">
         <Text className="underline underline-offset-2 text-blue-500 text-2xl">
           Go to tabs
         </Text>
