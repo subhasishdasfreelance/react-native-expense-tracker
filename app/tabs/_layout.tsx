@@ -2,8 +2,14 @@ import { tabs } from "@/shared/constants/data";
 import { colors, components } from "@/shared/constants/theme";
 import { cn } from "@/shared/util/cn";
 import { Tabs } from "expo-router";
+import { styled } from "nativewind";
 import { OpaqueColorValue, View } from "react-native";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
+import {
+  SafeAreaView as RNSafeAreaView,
+  useSafeAreaInsets,
+} from "react-native-safe-area-context";
+
+const SafeAreaView = styled(RNSafeAreaView);
 
 type TabIconProps = {
   focused: boolean;
